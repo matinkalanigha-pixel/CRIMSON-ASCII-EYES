@@ -1,20 +1,30 @@
 # 🔴 CRIMSON ASCII EYES
 
-### A Procedural 3D-Style Horror Eye Experience Built with Python
+### Interactive Procedural ASCII Horror Eyes
 
-CRIMSON ASCII EYES is an experimental interactive horror graphics project built with **Python, NumPy, and Pygame**.
+CRIMSON ASCII EYES is an experimental Python graphics project that creates an interactive horror-style eye experience using **NumPy and Pygame**.
 
-It transforms procedural eye rendering into a dark, animated ASCII experience. The eyes follow the mouse cursor, feature spherical shading and detailed iris textures, and can switch between human and reptilian appearances.
+The project combines mathematical spherical rendering, procedural eye textures, mouse tracking, red vascular details, dynamic lighting, and animated horror elements to create a dark ASCII-based visual experience.
 
-The project also includes an animated sinister grin, creating a distinctive horror-style face.
+It includes two independent versions: a dual-eye experience and a single-eye experience.
 
 ---
 
-## 🎬 Preview
+## 🎬 Project Showcase
 
-\<p align="center">   \<img src="assets/demo.gif" width="850" alt="CRIMSON ASCII EYES animated demonstration"> \</p>
+<p align="center">
+  <img src="assets/showcase.gif" width="850" alt="CRIMSON ASCII EYES Showcase">
+</p>
 
-*The animated preview demonstrates mouse tracking, eye transformations, and the animated horror grin.*
+*The showcase contains rendered project previews. It is not a live screen recording.*
+
+### Concept Art
+
+<p align="center">
+  <img src="assets/concept-art.png" width="850" alt="CRIMSON Horror Concept Art">
+</p>
+
+*This is an artistic concept image illustrating the project's horror direction, not an actual application screenshot.*
 
 ---
 
@@ -22,80 +32,128 @@ The project also includes an animated sinister grin, creating a distinctive horr
 
 ### 👁️ Procedural Eye Rendering
 
-- Two independently rendered eyes.
-- Smooth binocular mouse tracking.
-- Independent eye convergence toward the cursor.
-- Spherical surface mapping and 3D-style eye rotation.
-- Detailed iris fibers, textures, and radial structures.
-- Dark limbal rings and deep pupil shading.
+- Spherical eye geometry using mathematical surface mapping.
+- Dynamic 3D-style eye rotation.
+- Mouse-controlled eye movement.
+- Detailed iris structures and radial fibers.
+- Deep black pupils.
+- Procedural red blood vessels on the sclera.
 - Corneal reflections and wet-surface highlights.
-- Detailed sclera with branching red blood vessels.
-- Dynamic lighting and ambient occlusion.
-- Automatic blinking and subtle eye movements.
+- Dynamic directional lighting.
+- Ambient occlusion and spherical shading.
+- Automatic blinking.
+- Subtle involuntary eye movements.
 
-### 🐊 Human / Reptile Transformation
+### 👀 Dual-Eye Experience
 
-The project includes two eye appearances.
+The dual-eye version renders two independently positioned eyes.
 
-**Human Eye Mode**
+Features include:
+
+- Independent eye orientation.
+- Binocular mouse tracking.
+- Natural convergence toward the cursor.
+- Synchronized blinking.
+- Separate spherical surface calculations.
+- Matching human and reptile appearances.
+
+Each eye calculates its own viewing direction toward the mouse pointer.
+
+### 🐊 Human / Crocodile Transformation
+
+The project features two visual eye modes.
+
+**Human Mode**
 
 - Round pupils.
-- Detailed red iris.
-- Natural-looking sclera.
-- Branched blood vessels.
-- Spherical corneal highlights.
+- Red iris coloration.
+- Detailed white sclera.
+- Branched red blood vessels.
+- Detailed eyelids.
+- Corneal reflections.
 
-**Reptile / Crocodile Eye Mode**
+**Crocodile / Reptile Mode**
 
 - Vertical slit pupils.
 - Amber and copper iris coloration.
-- Heavier reptilian eyelids.
-- Scaled skin-like details around the eyelids.
-- Different eye geometry and shading.
+- Reptilian eyelid geometry.
+- Raised brow structures.
+- Overlapping skin-like scales.
+- Different shading and surface details.
 
-**How to transform:**
+**How to switch:**
 
-Right-click anywhere inside the application to switch between Human Eye Mode and Reptile Eye Mode.
+Right-click anywhere inside the application to switch between Human Mode and Crocodile Mode.
 
-Both eyes change appearance simultaneously.
+In the dual-eye version, both eyes change modes together.
 
 ### 😈 Animated Horror Grin
 
-The two-eye version includes an animated horror-style grin.
+The dual-eye version includes a procedural animated horror grin.
+
+Features include:
 
 - Wide crescent-shaped smile.
-- Sharp, triangular teeth.
+- Sharp triangular teeth.
 - Irregular tooth shapes and spacing.
-- Deep, dark mouth interior.
+- Dark mouth interior.
 - Animated jaw movement.
-- Sinister facial appearance.
+- Sinister visual expression.
 
-Press `G` to show or hide the animated grin.
+The grin is displayed by default.
 
-### 🎨 ASCII Rendering
+Press `G` to show or hide it.
 
-The visual output is generated through a custom ASCII rendering pipeline.
+This is a visual animation. No laugh audio is generated.
 
-- Character-based image representation.
-- Custom red and white color palette.
-- Procedural textures.
-- Dynamic lighting and shadows.
-- Dark crimson horror atmosphere.
+### 🩸 Sclera Blood Vessels
 
-The graphics are generated programmatically rather than relying on pre-rendered eye images.
+The white part of the eye contains procedural red blood vessels.
+
+- Curved vessel structures.
+- Main vessels and smaller branches.
+- Different vessel thicknesses.
+- Surface-based spherical mapping.
+- Vessels follow eye rotation.
+- Vessel paths remain attached to the visible eyeball surface.
+
+### 🎨 ASCII Rendering Engine
+
+The final visual output is converted into colored ASCII characters.
+
+The rendering pipeline includes:
+
+- Procedural RGB image generation.
+- Character-based brightness mapping.
+- Custom red and white color palettes.
+- Cell-based image sampling.
+- Glyph atlas generation.
+- Fast ASCII surface composition.
+
+The visual appearance is generated mathematically rather than using static eye images.
 
 ---
 
 ## 🖱️ Controls
 
-| Input       | Action                                 |
-| ----------- | -------------------------------------- |
-| Move Mouse  | Eyes follow the cursor                 |
-| Right Click | Switch between Human and Reptile modes |
-| G           | Toggle the animated horror grin        |
-| ESC         | Exit the application                   |
+### Dual-Eye Version
 
-*The G key is available in the two-eye version.*
+| Input | Action |
+|---|---|
+| Move Mouse | Both eyes follow the cursor |
+| Right Click | Switch between Human and Crocodile modes |
+| G | Show / hide the animated horror grin |
+| ESC | Exit |
+
+### Single-Eye Version
+
+| Input | Action |
+|---|---|
+| Move Mouse | Eye follows the cursor |
+| Right Click | Switch between Human and Crocodile modes |
+| ESC | Exit |
+
+*The animated grin and its G-key control are exclusive to the dual-eye version.*
 
 ---
 
@@ -106,33 +164,44 @@ CRIMSON-ASCII-EYES/
 │
 ├── twoeye-finished.py
 ├── eye-finish.py
-├── requirements.txt
-├── README.md
-├── LICENSE
 │
-└── assets/
-    ├── demo.gif
-    ├── human-mode.png
-    ├── reptile-mode.png
-    └── devil-grin.png
+├── README.md
+├── requirements.txt
+├── CONTRIBUTING.md
+├── CHANGELOG.md
+│
+├── assets/
+│   ├── showcase.gif
+│   ├── concept-art.png
+│   ├── human-mode.png
+│   ├── reptile-mode.png
+│   ├── look-left.png
+│   ├── look-right.png
+│   └── devil-grin.png
+│
+└── .gitignore
 ```
 
 ### Available Versions
 
-| File                 | Description                                                                          |
-| -------------------- | ------------------------------------------------------------------------------------ |
-| `twoeye-finished.py` | Two-eye version with binocular tracking, reptile mode, and animated horror grin      |
-| `eye-finish.py`      | Single-eye version with spherical 3D-style movement and human/reptile transformation |
+| File | Description |
+|---|---|
+| `twoeye-finished.py` | Two-eye version with binocular tracking, reptile transformation and animated horror grin |
+| `eye-finish.py` | Single-eye version with spherical rendering, mouse tracking and human/reptile transformation |
 
-The two-eye version is the main recommended experience.
+The dual-eye version is the main recommended experience.
 
 ---
 
 ## ⚙️ Requirements
 
+The project requires:
+
 - Python 3
 - NumPy
 - Pygame
+
+No external eye models or image assets are required to run the rendering engine.
 
 ### Installation
 
@@ -148,20 +217,19 @@ Enter the project directory:
 cd CRIMSON-ASCII-EYES
 ```
 
-Create and activate a virtual environment:
+Create a virtual environment:
 
 ```bash
 python3 -m venv .venv
+```
+
+Activate it:
+
+```bash
 source .venv/bin/activate
 ```
 
-Install dependencies:
-
-```bash
-python -m pip install numpy pygame
-```
-
-Alternatively, install from `requirements.txt`:
+Install the dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -169,9 +237,9 @@ python -m pip install -r requirements.txt
 
 ---
 
-## ▶️ Run the Project
+## ▶️ Running the Project
 
-### Two-Eye Version
+### Dual-Eye Version
 
 ```bash
 python3 twoeye-finished.py
@@ -187,20 +255,23 @@ python3 eye-finish.py
 
 ## 🛠️ Customization
 
-You can experiment with the rendering configuration and visual parameters, including:
+The rendering engine can be modified and experimented with.
 
-- Render resolution.
+Some configurable areas include:
+
+- Rendering resolution.
 - ASCII character density.
-- Eye geometry.
-- Iris and pupil dimensions.
+- Eye dimensions and proportions.
+- Iris and pupil geometry.
 - Lighting direction and intensity.
-- Blood vessel appearance.
+- Blood vessel distribution.
+- Eye tracking sensitivity.
 - Blink timing.
-- Mouse tracking sensitivity.
-- Reptile eye appearance.
-- Horror lighting and visual effects.
+- Reptilian eye appearance.
+- Corneal reflections.
+- Horror visual effects.
 
-The rendering system is designed to be modified and experimented with.
+Users are encouraged to experiment with the rendering system and develop their own visual variations.
 
 ---
 
@@ -208,28 +279,40 @@ The rendering system is designed to be modified and experimented with.
 
 Contributions and experimental modifications are welcome.
 
-You are welcome to fork this project, experiment with the rendering engine, improve the eye geometry, create new visual effects, or introduce additional features.
+You are encouraged to:
 
-**However, please preserve the original project attribution.**
+- Improve the rendering engine.
+- Experiment with eye geometry.
+- Develop new eye appearances.
+- Improve the ASCII conversion pipeline.
+- Add visual effects.
+- Optimize performance.
+- Introduce new animation techniques.
 
-If you use, modify, or redistribute this project, please:
+### Original Source Attribution
 
-1. Keep a reference to the original repository.
-2. Mention the original version or release used as your starting point.
-3. Clearly document your modifications.
-4. Do not present the original work as an entirely independent project.
-5. Keep the original source attribution in modified copies.
+If you fork, modify, or redistribute this project, please preserve its original attribution.
 
-### Required Attribution Format for Modified Versions
+Modified versions should clearly identify:
 
-When publishing a modified version, include something similar to this in your README or source-code header:
+1. The original project name.
+2. The original repository URL.
+3. The original version or release used.
+4. The person responsible for modifications.
+5. A description of the changes.
+
+Please do not present the original implementation as entirely your own work.
+
+### Suggested Attribution Format
+
+Include the following in your README or source-code header when publishing a modified version:
 
 ```text
 Based on:
 CRIMSON ASCII EYES
 
 Original Repository:
-https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES
+https://github.com/YOUR_USERNAME/CRIMSON-ASCII-EYES
 
 Original Version:
 v1.0.0
@@ -241,31 +324,56 @@ Modifications:
 Describe your changes here.
 ```
 
-This helps preserve the project's development history and gives proper credit to its original source.
+### Contributions
 
-If you create an interesting improvement, consider submitting a Pull Request so it can be reviewed for inclusion in the main project.
+If you create an improvement that could benefit the original project, consider submitting a Pull Request.
 
----
-
-## 📌 Project Notes
-
-CRIMSON ASCII EYES is an experimental procedural graphics project.
-
-Its 3D appearance is produced through mathematical spherical mapping, lighting, shading, and corneal reflections rather than a conventional 3D modeling engine.
-
-Visual quality and performance may vary depending on hardware, display resolution, and rendering configuration.
+Please describe your modifications clearly so they can be reviewed.
 
 ---
 
-## 👁️ Project Identity
+## 📌 Technical Notes
+
+CRIMSON ASCII EYES is a procedural graphics experiment.
+
+Its 3D appearance is produced through mathematical spherical surface mapping, rotation, lighting, shading and corneal reflection calculations.
+
+It does not use a conventional 3D modeling engine.
+
+The final display is an ASCII representation of the rendered image. Therefore, the available character resolution affects the amount of visible detail.
+
+Performance may vary depending on hardware, display resolution and rendering configuration.
+
+---
+
+## 📜 License
+
+No software license has been selected for this repository yet.
+
+A public GitHub repository is publicly viewable, but public visibility alone does not grant permission to reuse or redistribute its code.
+
+Check the repository's LICENSE file before using or redistributing the project.
+
+---
+
+## 👁️ Project Information
 
 **Project:** CRIMSON ASCII EYES
+
 **Language:** Python
-**Graphics:** NumPy + Pygame
-**Style:** ASCII / Procedural Graphics / 3D-Style Horror
-**Main Interaction:** Real-time Mouse Tracking
+
+**Graphics Libraries:** NumPy, Pygame
+
+**Rendering Style:** Procedural ASCII Graphics
+
+**Visual Style:** Dark / Crimson / Horror
+
+**Interaction:** Real-Time Mouse Tracking
+
+**Main Versions:** Dual-Eye and Single-Eye
 
 ---
 
-### Explore. Modify. Experiment. Give Credit.
+### Explore. Experiment. Create. Preserve Attribution.
 
+If you build something interesting using this project, remember to acknowledge the original source.
