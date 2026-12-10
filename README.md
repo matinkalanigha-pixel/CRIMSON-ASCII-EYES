@@ -136,24 +136,16 @@ The visual appearance is generated mathematically rather than using static eye i
 
 ## 🖱️ Controls
 
-### Dual-Eye Version
+### Dual-Eye Mode
 
-| Input | Action |
-|---|---|
-| Move Mouse | Both eyes follow the cursor |
-| Right Click | Switch between Human and Crocodile modes |
-| G | Show / hide the animated horror grin |
-| ESC | Exit |
+- Move the mouse to control the eye direction.
+- Right-click to switch between the available eye modes.
 
-### Single-Eye Version
+### Single-Eye Mode
 
-| Input | Action |
-|---|---|
-| Move Mouse | Eye follows the cursor |
-| Right Click | Switch between Human and Crocodile modes |
-| ESC | Exit |
-
-*The animated grin and its G-key control are exclusive to the dual-eye version.*
+- Move the mouse to control the eye direction.
+- Right-click to switch between the available eye modes.
+- Press `ESC` to exit.
 
 ---
 
