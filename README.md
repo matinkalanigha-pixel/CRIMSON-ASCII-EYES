@@ -191,48 +191,115 @@ The dual-eye version is the main recommended experience.
 
 ---
 
-## ⚙️ Requirements
+## ⚙️ ## Requirements
 
 The project requires:
 
-- Python 3
+- Python 3.9 or newer
 - NumPy
 - Pygame
+- Git (optional, for cloning the repository)
 
 No external eye models or image assets are required to run the rendering engine.
 
-### Installation
+## Installation
 
-Clone the repository:
+### 1. Download the Project
+
+Choose your operating system:
+
+**Windows**
+- Open the GitHub repository.
+- Click the green **Code** button.
+- Select **Download ZIP**.
+- Extract the downloaded archive.
+
+**macOS**
+- Open the GitHub repository.
+- Click the green **Code** button.
+- Select **Download ZIP**.
+- Extract the downloaded archive.
+
+**Linux**
+- Open a terminal and run:
 
 ```bash
 git clone https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES.git
-```
-
-Enter the project directory:
-
-```bash
 cd CRIMSON-ASCII-EYES
 ```
 
-Create a virtual environment:
+Alternatively, download the ZIP archive from GitHub.
+
+### 2. Open the Project Directory
+
+If you downloaded the ZIP archive, open a terminal in the extracted `CRIMSON-ASCII-EYES` directory.
+
+### 3. Create a Virtual Environment
+
+**Windows (PowerShell):**
+
+```powershell
+py -m venv .venv
+```
+
+**macOS / Linux:**
 
 ```bash
 python3 -m venv .venv
 ```
 
-Activate it:
+### 4. Activate the Virtual Environment
+
+**Windows (PowerShell):**
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+**Windows (Command Prompt):**
+
+```cmd
+.venv\Scripts\activate.bat
+```
+
+**macOS / Linux:**
 
 ```bash
 source .venv/bin/activate
 ```
 
-Install the dependencies:
+### 5. Install Dependencies
+
+After activating the virtual environment, run:
 
 ```bash
+python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
+### 6. Run the Project
+
+**Single-Eye Version:**
+
+```bash
+python eye-finish.py
+```
+
+**Dual-Eye Version:**
+
+```bash
+python twoeye-finished.py
+```
+
+## Platform Compatibility
+
+| Operating System | Installation Method |
+|---|---|
+| Windows 10 / 11 | Python + Pygame |
+| macOS | Python + Pygame |
+| Linux | Python + Pygame |
+
+**Note:** CRIMSON ASCII EYES currently runs from Python source code. Standalone installers (`.exe`, `.dmg`, or Linux packages) are not currently provided.
 ---
 
 ## ▶️ Running the Project
