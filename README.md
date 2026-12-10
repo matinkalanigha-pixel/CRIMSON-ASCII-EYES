@@ -312,7 +312,7 @@ Based on:
 CRIMSON ASCII EYES
 
 Original Repository:
-https://github.com/YOUR_USERNAME/CRIMSON-ASCII-EYES
+https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES
 
 Original Version:
 v1.0.0
