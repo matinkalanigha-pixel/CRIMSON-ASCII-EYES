@@ -208,7 +208,7 @@ No external eye models or image assets are required to run the rendering engine.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CRIMSON-ASCII-EYES.git
+git clone https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES.git
 ```
 
 Enter the project directory:
