@@ -169,17 +169,12 @@ CRIMSON-ASCII-EYES/
 ├── requirements.txt
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
+├── .gitignore
 │
-├── assets/
-│   ├── showcase.gif
-│   ├── concept-art.png
-│   ├── human-mode.png
-│   ├── reptile-mode.png
-│   ├── look-left.png
-│   ├── look-right.png
-│   └── devil-grin.png
-│
-└── .gitignore
+└── assets/
+    ├── single-eye-mode.png
+    ├── reptile-look-right.png
+    └── ascii-output-reference.png
 ```
 
 ### Available Versions
