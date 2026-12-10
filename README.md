@@ -33,7 +33,7 @@ It includes two independent versions: a dual-eye experience and a single-eye exp
 
 ![single-eye](assets/single-eye.png)
 
-*This is an actual photo of the project.*
+*These are the real photos of the project.*
 
 ---
 
