@@ -31,7 +31,7 @@ It includes two independent versions: a dual-eye experience and a single-eye exp
   <img src="assets/ascii-output-reference.png" width="850" alt="Original photo">
 </p>
 
-**his is an actual photo of the project.*
+*This is an actual photo of the project.*
 ---
 
 ## ✨ Features
