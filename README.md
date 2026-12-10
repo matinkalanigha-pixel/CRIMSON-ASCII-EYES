@@ -31,10 +31,10 @@ It includes two independent versions: a dual-eye experience and a single-eye exp
   <img src="assets/ascii-output-reference.png" width="850" alt="Original photo">
 </p>
 
+![single-eye](assets/single-eye.png)
+
 *This is an actual photo of the project.*
 
-### single photo
-![Single Eye Mode](assets/single-eye-mode.png)
 ---
 
 ## ✨ Features
