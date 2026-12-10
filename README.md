@@ -134,17 +134,20 @@ The visual appearance is generated mathematically rather than using static eye i
 
 ---
 
+
 ## 🖱️ Controls
 
 ### Dual-Eye Mode
 
-- Move the mouse to control the eye direction.
-- Right-click to switch between the available eye modes.
+- Move the mouse to control both eye directions.
+- Right-click to switch between Human Mode and Crocodile Mode.
+- Press `G` to show or hide the animated horror grin.
+- Press `ESC` to exit.
 
 ### Single-Eye Mode
 
 - Move the mouse to control the eye direction.
-- Right-click to switch between the available eye modes.
+- Right-click to switch between Human Mode and Crocodile Mode.
 - Press `ESC` to exit.
 
 ---
@@ -335,11 +338,11 @@ Performance may vary depending on hardware, display resolution and rendering con
 
 ## 📜 License
 
-No software license has been selected for this repository yet.
+No open-source software license has been selected for this project yet.
 
-A public GitHub repository is publicly viewable, but public visibility alone does not grant permission to reuse or redistribute its code.
+The repository is publicly viewable, but public visibility alone does not grant permission to reuse, modify, or redistribute the code.
 
-Check the repository's LICENSE file before using or redistributing the project.
+Please contact the project author for permission before reusing or redistributing this project.
 
 ---
 
