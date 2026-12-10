@@ -191,7 +191,7 @@ The dual-eye version is the main recommended experience.
 
 ---
 
-## ⚙️ ## Requirements
+## ⚙️ Requirements
 
 The project requires:
 
