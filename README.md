@@ -233,7 +233,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## 4. Run the project
+## 4. ▶️ Run the project
 
 ### Single-Eye Version
 
@@ -255,22 +255,6 @@ The current project requires:
 numpy
 pygame
 ```
----
-
-## ▶️ Running the Project
-
-### Dual-Eye Version
-
-```bash
-python3 twoeye-finished.py
-```
-
-### Single-Eye Version
-
-```bash
-python3 eye-finish.py
-```
-
 ---
 
 ## 🛠️ Customization
