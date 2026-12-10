@@ -28,7 +28,7 @@ It includes two independent versions: a dual-eye experience and a single-eye exp
 
 ### Original photo
 <p align="center">
-  <img src="assets/output-reference.png" width="850" alt="Original photo">
+  <img src="assets/ascii-output-reference.png" width="850" alt="Original photo">
 </p>
 ---
 
