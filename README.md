@@ -25,9 +25,10 @@ It includes two independent versions: a dual-eye experience and a single-eye exp
 </p>
 
 *This is an artistic concept image illustrating the project's horror direction, not an actual application screenshot.*
+
 ### Original photo
 <p align="center">
-  <img src="assets/output-reference.png" width "850" alt="Original photo">
+  <img src="assets/output-reference.png" width="850" alt="Original photo">
 </p>
 ---
 
