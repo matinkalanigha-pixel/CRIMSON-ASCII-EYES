@@ -1,43 +1,74 @@
 # Contributing to CRIMSON ASCII EYES
 
-Contributions, improvements and experimental modifications are welcome!
+Thank you for your interest in contributing to CRIMSON ASCII EYES!
 
-You are welcome to improve the rendering engine, optimize performance, develop new eye appearances, and introduce new visual effects.
+Contributions, bug reports, suggestions, and improvements are welcome.
 
-## Attribution Rules
+## Project Information
 
-If you use, modify, fork or redistribute this project:
+**Project Name:** CRIMSON ASCII EYES
 
-1. Preserve the original project name.
-2. Include a reference to the original repository.
-3. Mention the original version used as your starting point.
-4. Clearly document your modifications.
-5. Give proper credit to the original author.
-6. Do not present the original implementation as entirely your own work.
+**Repository:**  
+https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES
 
-## Modified Versions
+## How to Contribute
 
-Please include the following information in your modified project's README or source-code header:
+1. Fork this repository.
+2. Create a new branch for your changes.
+3. Make your changes.
+4. Test your changes before submitting them.
+5. Commit and push your changes.
+6. Open a Pull Request describing what you changed and why.
 
-Original Project:
-CRIMSON ASCII EYES
+## Contribution Guidelines
 
-Original Repository:
-[YOUR_REPOSITORY_URL](https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES)
+- Keep the existing coding style consistent.
+- Write clear and understandable code.
+- Avoid adding unnecessary dependencies.
+- Test your changes before submitting a Pull Request.
+- Do not remove existing features without a clear reason.
+- Clearly explain any new feature or behavior.
+- Update the README when your changes affect installation, controls, or functionality.
 
-Original Version:
-v1.0.0
+## Bug Reports
 
-Modified By:
-CRIMSON-ASCII-EYES
+When reporting a bug, please include:
 
-Modifications:
-Describe your changes here.
+- A short description of the problem.
+- Steps to reproduce it.
+- Your operating system.
+- Your Python version.
+- Any relevant error messages.
 
-## Pull Requests
+## Feature Requests
 
-Improvements and contributions are welcome.
+Feature suggestions are welcome. Please explain:
 
-Please explain your changes clearly when submitting a Pull Request.
+- What the proposed feature does.
+- Why it would be useful.
+- How it could improve the project.
 
-Thank you for respecting the original project and its development history!
+## Original Project and Modifications
+
+If you create a modified version or derivative of this project, clearly identify the original repository and describe your modifications.
+
+**Original Project:** CRIMSON ASCII EYES
+
+**Original Repository:**  
+https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES
+
+**Modified By:** Your Name
+
+**Modifications:** Describe your changes here.
+
+## Code of Conduct
+
+Be respectful and constructive when communicating with other contributors.
+
+Harassment, personal attacks, and disrespectful behavior are not acceptable.
+
+## Questions
+
+For questions or discussions, use the GitHub Issues section of this repository.
+
+Thank you for helping improve CRIMSON ASCII EYES!
