@@ -343,13 +343,13 @@ Performance may vary depending on hardware, display resolution and rendering con
 ---
 ## 👨‍💻 Creator
 
-Created and developed by **matinkalanigha-pixel**.
+**Created and developed by:** matinkalanigha-pixel
 
-GitHub: https://github.com/matinkalanigha-pixel
+**GitHub:** https://github.com/matinkalanigha-pixel
 
-Project: CRIMSON ASCII EYES
+**Project:** CRIMSON ASCII EYES
 
-Thank you to everyone who contributes ideas, improvements, bug reports, and feedback to this project.
+Thank you to everyone who contributes ideas, improvements, bug reports, and feedback.
 
 ---
 ## 📜 License
