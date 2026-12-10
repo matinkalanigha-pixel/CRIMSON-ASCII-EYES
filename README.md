@@ -341,7 +341,17 @@ The final display is an ASCII representation of the rendered image. Therefore, t
 Performance may vary depending on hardware, display resolution and rendering configuration.
 
 ---
+## 👨‍💻 Creator
 
+Created and developed by **matinkalanigha-pixel**.
+
+GitHub: https://github.com/matinkalanigha-pixel
+
+Project: CRIMSON ASCII EYES
+
+Thank you to everyone who contributes ideas, improvements, bug reports, and feedback to this project.
+
+---
 ## 📜 License
 
 No open-source software license has been selected for this project yet.
