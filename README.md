@@ -32,6 +32,9 @@ It includes two independent versions: a dual-eye experience and a single-eye exp
 </p>
 
 *This is an actual photo of the project.*
+
+### single photo
+![Single Eye Mode](assets/single-eye-mode.png)
 ---
 
 ## ✨ Features
@@ -163,19 +166,18 @@ The visual appearance is generated mathematically rather than using static eye i
 ```text
 CRIMSON-ASCII-EYES/
 │
+├── assets/
+│   ├── single-eye-mode.png
+│   ├── reptile-look-right.png
+│   └── ascii-output-reference.png
+│
 ├── twoeye-finished.py
 ├── eye-finish.py
-│
 ├── README.md
 ├── requirements.txt
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
-├── .gitignore
-│
-└── assets/
-    ├── single-eye-mode.png
-    ├── reptile-look-right.png
-    └── ascii-output-reference.png
+└── .gitignore
 ```
 
 ### Available Versions
@@ -354,9 +356,9 @@ Thank you to everyone who contributes ideas, improvements, bug reports, and feed
 ---
 ## 📜 License
 
-No open-source software license has been selected for this project yet.
+No software license has been selected for this repository yet.
 
-The repository is publicly viewable, but public visibility alone does not grant permission to reuse, modify, or redistribute the code.
+A public GitHub repository is publicly viewable, but public visibility alone does not grant permission to reuse, modify, or redistribute its code.
 
 Please contact the project author for permission before reusing or redistributing this project.
 
